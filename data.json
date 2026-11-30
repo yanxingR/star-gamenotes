@@ -4330,5 +4330,62 @@
     "release_year": 2026,
     "platform": "PC",
     "name_en": "Psycho-Sleuth"
+  },
+  {
+    "name": "银松镇",
+    "score": 8.52,
+    "tag": "顶级",
+    "dims": [
+      9.2,
+      6.59,
+      8.0,
+      8.85,
+      10.0,
+      9.0,
+      8.4,
+      9.0
+    ],
+    "sub_dims": [
+      [
+        8,
+        10
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9
+      ]
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/4a1a2b88d7536022bba475e7d13879c03853f8b5/library_header_schinese_2x.jpg",
+    "cover_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/61c8b99cfc3cbe405acb75a85d4d096bbc833df6/library_capsule_schinese_2x.jpg",
+    "created_at": "2026-11-30T01:45:53.547635+00:00",
+    "id": 442,
+    "description": "压抑，诡异，惊悚。在一款类银游戏中体验类寂静岭的感官体验",
+    "genre": "角色扮演/横版/动作/类银/恐怖/射击/手绘风",
+    "playtime": "12h+",
+    "developer": "Wych Elm",
+    "release_year": 2026,
+    "platform": "PC/PS5/Xbox/NS",
+    "name_en": "Silver Pines"
   }
 ]
