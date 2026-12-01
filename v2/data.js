@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-11-30",
+ "generatedAt": "2026-12-01",
  "dims": [
   {
    "key": "craft",
@@ -5250,6 +5250,7 @@ window.GN_DATA = {
     "类银",
     "恐怖",
     "射击",
+    "解谜",
     "手绘风"
    ],
    "playtime": "12h+",
