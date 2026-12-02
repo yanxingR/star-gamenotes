@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-01",
+ "generatedAt": "2026-12-02",
  "dims": [
   {
    "key": "craft",
@@ -121,7 +121,7 @@ window.GN_DATA = {
   },
   "yearMin": 2017,
   "yearMax": 2026,
-  "gamesThisYear": 34
+  "gamesThisYear": 33
  },
  "dimAvg": {
   "craft": 8.439,
@@ -2456,7 +2456,7 @@ window.GN_DATA = {
    ],
    "playtime": "40h+",
    "developer": "Media Vision",
-   "year": 2026,
+   "year": 2025,
    "platform": [
     "PC",
     "PS5",
@@ -3182,14 +3182,15 @@ window.GN_DATA = {
    ],
    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672810/header_2x.jpg?t=1784714312",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1672810/0e474e0209f0cb45a11a9c424fe809adbc47945e/library_600x900_schinese_2x.jpg",
-   "desc": "飞船已经忘了自己要往哪去。你醒来，成为它继续漂流的理由",
+   "desc": "飞船已经忘了自己要往哪去，你的觉醒成为它漂流的唯一理由",
    "genre": [
     "角色扮演",
     "横版",
     "平台跳跃",
     "动作",
     "类银",
-    "手绘风"
+    "手绘风",
+    "独立"
    ],
    "playtime": "35h+",
    "developer": "Douze Dixièmes（已解散）",
