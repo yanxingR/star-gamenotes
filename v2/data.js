@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-13",
  "dims": [
   {
    "key": "craft",
@@ -98,8 +98,8 @@ window.GN_DATA = {
   }
  ],
  "stats": {
-  "count": 77,
-  "avg": 8.1916,
+  "count": 78,
+  "avg": 8.1967,
   "median": 8.15,
   "max": 9.31,
   "min": 6.59,
@@ -112,7 +112,7 @@ window.GN_DATA = {
    "MlO:Memories in Orbit"
   ],
   "tagCounts": {
-   "夯": 12,
+   "夯": 13,
    "顶级": 20,
    "人上人": 21,
    "NPC": 16,
@@ -124,14 +124,14 @@ window.GN_DATA = {
   "gamesThisYear": 33
  },
  "dimAvg": {
-  "craft": 8.439,
-  "content": 7.5338,
-  "gameplay": 8.4026,
-  "story": 7.2322,
-  "immersion": 9.026,
-  "art": 8.2468,
-  "audio": 8.6429,
-  "love": 8.9805
+  "craft": 8.4436,
+  "content": 7.5506,
+  "gameplay": 8.4167,
+  "story": 7.2387,
+  "immersion": 9.0385,
+  "art": 8.2308,
+  "audio": 8.6244,
+  "love": 8.9936
  },
  "games": [
   {
@@ -199,7 +199,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 367,
@@ -332,7 +332,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 369,
@@ -398,7 +398,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 31
+   "rank": 32
   },
   {
    "id": 370,
@@ -465,7 +465,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 371,
@@ -530,7 +530,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 372,
@@ -664,7 +664,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 374,
@@ -730,7 +730,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 48
+   "rank": 49
   },
   {
    "id": 375,
@@ -796,7 +796,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 376,
@@ -1065,7 +1065,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 47
+   "rank": 48
   },
   {
    "id": 380,
@@ -1131,7 +1131,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 381,
@@ -1330,7 +1330,7 @@ window.GN_DATA = {
     "PC",
     "PS5"
    ],
-   "rank": 53
+   "rank": 54
   },
   {
    "id": 384,
@@ -1464,7 +1464,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 38
+   "rank": 39
   },
   {
    "id": 386,
@@ -1531,7 +1531,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 54
+   "rank": 55
   },
   {
    "id": 387,
@@ -1595,7 +1595,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 32
+   "rank": 33
   },
   {
    "id": 388,
@@ -1660,7 +1660,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 389,
@@ -1726,7 +1726,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 390,
@@ -1791,7 +1791,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 391,
@@ -1860,7 +1860,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 392,
@@ -2131,7 +2131,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 30
+   "rank": 31
   },
   {
    "id": 396,
@@ -2196,7 +2196,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 35
+   "rank": 36
   },
   {
    "id": 397,
@@ -2329,7 +2329,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 399,
@@ -2396,7 +2396,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 33
+   "rank": 34
   },
   {
    "id": 400,
@@ -2463,7 +2463,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 56
+   "rank": 57
   },
   {
    "id": 401,
@@ -2530,7 +2530,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 402,
@@ -2594,7 +2594,7 @@ window.GN_DATA = {
     "PC",
     "PS5"
    ],
-   "rank": 27
+   "rank": 28
   },
   {
    "id": 403,
@@ -2663,7 +2663,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 404,
@@ -2728,7 +2728,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 405,
@@ -2792,7 +2792,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 46
+   "rank": 47
   },
   {
    "id": 406,
@@ -2862,7 +2862,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 34
+   "rank": 35
   },
   {
    "id": 407,
@@ -2929,7 +2929,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 20
+   "rank": 21
   },
   {
    "id": 408,
@@ -2995,7 +2995,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 29
+   "rank": 30
   },
   {
    "id": 409,
@@ -3062,7 +3062,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 42
+   "rank": 43
   },
   {
    "id": 410,
@@ -3131,7 +3131,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 49
+   "rank": 50
   },
   {
    "id": 411,
@@ -3269,7 +3269,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 21
+   "rank": 22
   },
   {
    "id": 413,
@@ -3404,7 +3404,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 415,
@@ -3474,7 +3474,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 416,
@@ -3543,7 +3543,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 26
+   "rank": 27
   },
   {
    "id": 417,
@@ -3676,7 +3676,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 23
+   "rank": 24
   },
   {
    "id": 419,
@@ -3742,7 +3742,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 43
+   "rank": 44
   },
   {
    "id": 420,
@@ -3809,7 +3809,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 44
+   "rank": 45
   },
   {
    "id": 421,
@@ -3874,7 +3874,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 422,
@@ -3938,7 +3938,7 @@ window.GN_DATA = {
    "platform": [
     "PC"
    ],
-   "rank": 36
+   "rank": 37
   },
   {
    "id": 423,
@@ -4002,7 +4002,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 424,
@@ -4133,7 +4133,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 28
+   "rank": 29
   },
   {
    "id": 426,
@@ -4200,7 +4200,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 427,
@@ -4265,7 +4265,7 @@ window.GN_DATA = {
    "platform": [
     "PC"
    ],
-   "rank": 41
+   "rank": 42
   },
   {
    "id": 428,
@@ -4330,7 +4330,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 39
+   "rank": 40
   },
   {
    "id": 429,
@@ -4396,7 +4396,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 40
+   "rank": 41
   },
   {
    "id": 430,
@@ -4529,7 +4529,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 55
+   "rank": 56
   },
   {
    "id": 432,
@@ -4595,7 +4595,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 24
+   "rank": 25
   },
   {
    "id": 433,
@@ -4665,7 +4665,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 52
+   "rank": 53
   },
   {
    "id": 434,
@@ -4799,7 +4799,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 37
+   "rank": 38
   },
   {
    "id": 436,
@@ -4867,7 +4867,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 45
+   "rank": 46
   },
   {
    "id": 437,
@@ -4933,7 +4933,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 25
+   "rank": 26
   },
   {
    "id": 438,
@@ -4997,7 +4997,7 @@ window.GN_DATA = {
     "PC",
     "PS5"
    ],
-   "rank": 51
+   "rank": 52
   },
   {
    "id": 439,
@@ -5063,7 +5063,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 19
+   "rank": 20
   },
   {
    "id": 440,
@@ -5127,7 +5127,7 @@ window.GN_DATA = {
    "platform": [
     "PC"
    ],
-   "rank": 50
+   "rank": 51
   },
   {
    "id": 441,
@@ -5192,7 +5192,7 @@ window.GN_DATA = {
    "platform": [
     "PC"
    ],
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 442,
@@ -5263,7 +5263,64 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 22
+   "rank": 23
+  },
+  {
+   "id": 443,
+   "name": "女王魔域",
+   "name_en": "",
+   "score": 8.59,
+   "tag": "夯",
+   "dims": [
+    8.8,
+    8.85,
+    9.5,
+    7.74,
+    10.0,
+    7.0,
+    7.2,
+    10.0
+   ],
+   "subs": [
+    [
+     7.0,
+     10.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.5
+    ],
+    [
+     7.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/acc69afafb9d75c2f3b38b177c16a4b4b5a734c0/library_header_schinese_2x.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/009059cdb83d2af37d203657c78c468410a4e1f3/library_capsule_schinese_2x.jpg",
+   "desc": "",
+   "genre": [],
+   "playtime": "",
+   "developer": "",
+   "year": null,
+   "platform": [],
+   "rank": 19
   }
  ]
 };
