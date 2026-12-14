@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-13",
+ "generatedAt": "2026-12-14",
  "dims": [
   {
    "key": "craft",
@@ -121,7 +121,7 @@ window.GN_DATA = {
   },
   "yearMin": 2017,
   "yearMax": 2026,
-  "gamesThisYear": 33
+  "gamesThisYear": 34
  },
  "dimAvg": {
   "craft": 8.4436,
@@ -519,7 +519,8 @@ window.GN_DATA = {
    "desc": "《浪漫沙加2》完全重制版，感受30年前JRPG的魅力。玩家将化身历代皇帝，与七英雄展开长达数千年的战斗",
    "genre": [
     "JRPG",
-    "回合制"
+    "回合制",
+    "复古"
    ],
    "playtime": "40h+",
    "developer": "Square Enix",
@@ -983,7 +984,6 @@ window.GN_DATA = {
    "desc": "扮演铁匠之子亨利，在15世纪的波西米亚体验沉浸式生活和写实战斗，通过自己的选择塑造一段关于复仇与成长的史诗旅程",
    "genre": [
     "动作",
-    "冒险",
     "角色扮演",
     "开放世界"
    ],
@@ -3326,7 +3326,8 @@ window.GN_DATA = {
     "动作",
     "类魂",
     "像素风",
-    "独立"
+    "独立",
+    "复古"
    ],
    "playtime": "15h+",
    "developer": "Yacht Club Games",
@@ -4122,7 +4123,8 @@ window.GN_DATA = {
    "genre": [
     "JRPG",
     "角色扮演",
-    "回合制"
+    "回合制",
+    "复古"
    ],
    "playtime": "55h+",
    "developer": "Square Enix",
@@ -4451,7 +4453,8 @@ window.GN_DATA = {
    "genre": [
     "JRPG",
     "角色扮演",
-    "回合制"
+    "回合制",
+    "复古"
    ],
    "playtime": "65h+",
    "developer": "Falcom",
@@ -5252,7 +5255,8 @@ window.GN_DATA = {
     "恐怖",
     "射击",
     "解谜",
-    "手绘风"
+    "手绘风",
+    "独立"
    ],
    "playtime": "12h+",
    "developer": "Wych Elm",
@@ -5268,7 +5272,7 @@ window.GN_DATA = {
   {
    "id": 443,
    "name": "女王魔域",
-   "name_en": "",
+   "name_en": "Queen's Domain",
    "score": 8.59,
    "tag": "夯",
    "dims": [
@@ -5314,12 +5318,26 @@ window.GN_DATA = {
    ],
    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/acc69afafb9d75c2f3b38b177c16a4b4b5a734c0/library_header_schinese_2x.jpg",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/009059cdb83d2af37d203657c78c468410a4e1f3/library_capsule_schinese_2x.jpg",
-   "desc": "",
-   "genre": [],
-   "playtime": "",
-   "developer": "",
-   "year": null,
-   "platform": [],
+   "desc": "用近乎简陋的皮囊，承载了一个密度极高、拒绝妥协的探索迷宫，带给你一场无与伦比的开荒体验",
+   "genre": [
+    "角色扮演",
+    "动作",
+    "类银",
+    "类魂",
+    "射击",
+    "解谜",
+    "复古",
+    "独立"
+   ],
+   "playtime": "35h+",
+   "developer": "Freshly Baked Games",
+   "year": 2026,
+   "platform": [
+    "PC",
+    "PS5",
+    "Xbox",
+    "NS"
+   ],
    "rank": 19
   }
  ]
