@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-25",
  "dims": [
   {
    "key": "craft",
@@ -98,8 +98,8 @@ window.GN_DATA = {
   }
  ],
  "stats": {
-  "count": 78,
-  "avg": 8.1967,
+  "count": 79,
+  "avg": 8.1913,
   "median": 8.15,
   "max": 9.31,
   "min": 6.59,
@@ -114,24 +114,24 @@ window.GN_DATA = {
   "tagCounts": {
    "夯": 13,
    "顶级": 20,
-   "人上人": 21,
-   "NPC": 16,
-   "拉": 6,
+   "人上人": 20,
+   "NPC": 17,
+   "拉": 7,
    "拉完了": 2
   },
   "yearMin": 2017,
   "yearMax": 2026,
-  "gamesThisYear": 34
+  "gamesThisYear": 35
  },
  "dimAvg": {
-  "craft": 8.4436,
-  "content": 7.5506,
-  "gameplay": 8.4167,
-  "story": 7.2387,
-  "immersion": 9.0385,
-  "art": 8.2308,
-  "audio": 8.6244,
-  "love": 8.9936
+  "craft": 8.4329,
+  "content": 7.528,
+  "gameplay": 8.3987,
+  "story": 7.2519,
+  "immersion": 9.0127,
+  "art": 8.2532,
+  "audio": 8.6316,
+  "love": 8.981
  },
  "games": [
   {
@@ -199,7 +199,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 367,
@@ -465,7 +465,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 371,
@@ -531,7 +531,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 64
+   "rank": 65
   },
   {
    "id": 372,
@@ -665,7 +665,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 374,
@@ -797,7 +797,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 376,
@@ -1131,7 +1131,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 381,
@@ -1660,7 +1660,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 389,
@@ -1726,7 +1726,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 390,
@@ -1860,7 +1860,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 392,
@@ -2537,7 +2537,7 @@ window.GN_DATA = {
    "name": "仁王3",
    "name_en": "Nioh 3",
    "score": 8.43,
-   "tag": "人上人",
+   "tag": "顶级",
    "dims": [
     9.0,
     8.28,
@@ -2663,7 +2663,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 404,
@@ -2728,7 +2728,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 405,
@@ -3405,7 +3405,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 415,
@@ -3875,14 +3875,14 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 422,
    "name": "纵横秘湾",
    "name_en": "Corsair Cove",
    "score": 8.24,
-   "tag": "顶级",
+   "tag": "人上人",
    "dims": [
     9.6,
     8.47,
@@ -4003,7 +4003,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 424,
@@ -4202,7 +4202,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 427,
@@ -4809,7 +4809,7 @@ window.GN_DATA = {
    "name": "恶魔城：贝尔蒙特的诅咒",
    "name_en": "Castlevania: Belmont's Curse",
    "score": 8.05,
-   "tag": "人上人",
+   "tag": "NPC",
    "dims": [
     8.0,
     7.25,
@@ -5339,6 +5339,73 @@ window.GN_DATA = {
     "NS"
    ],
    "rank": 19
+  },
+  {
+   "id": 444,
+   "name": "愚者不灭",
+   "name_en": "Stupid Never Dies",
+   "score": 7.77,
+   "tag": "拉",
+   "dims": [
+    7.6,
+    5.76,
+    7.0,
+    8.28,
+    7.0,
+    10.0,
+    9.2,
+    8.0
+   ],
+   "subs": [
+    [
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3486530/06dd6216ce7739d9d5be7479c748b93c027cfb7c/header_2x.jpg?t=1795503941",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3486530/9add59c2b54cda7aa39836020cf757684c158e74/library_capsule_2x.jpg",
+   "desc": "笨蛋僵尸下地狱100层只为获得真爱",
+   "genre": [
+    "动作",
+    "角色扮演",
+    "Roguelike",
+    "闯关",
+    "电波系",
+    "刷宝"
+   ],
+   "playtime": "20h+",
+   "developer": "GPTRACK50",
+   "year": 2026,
+   "platform": [
+    "PC",
+    "PS5"
+   ],
+   "rank": 64
   }
  ]
 };

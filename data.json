@@ -2054,7 +2054,7 @@
   {
     "name": "仁王3",
     "score": 8.43,
-    "tag": "人上人",
+    "tag": "顶级",
     "dims": [
       9.0,
       8.28,
@@ -3194,7 +3194,7 @@
   {
     "name": "纵横秘湾",
     "score": 8.24,
-    "tag": "顶级",
+    "tag": "人上人",
     "dims": [
       9.6,
       8.47,
@@ -3992,7 +3992,7 @@
   {
     "name": "恶魔城：贝尔蒙特的诅咒",
     "score": 8.05,
-    "tag": "人上人",
+    "tag": "NPC",
     "dims": [
       8.0,
       7.25,
@@ -4444,5 +4444,62 @@
     "release_year": 2026,
     "platform": "PC/PS5/Xbox/NS",
     "name_en": "Queen's Domain"
+  },
+  {
+    "name": "愚者不灭",
+    "score": 7.77,
+    "tag": "拉",
+    "dims": [
+      7.6,
+      5.76,
+      7.0,
+      8.28,
+      7.0,
+      10.0,
+      9.2,
+      8.0
+    ],
+    "sub_dims": [
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        10
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        8
+      ]
+    ],
+    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3486530/06dd6216ce7739d9d5be7479c748b93c027cfb7c/header_2x.jpg?t=1795503941",
+    "cover_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3486530/9add59c2b54cda7aa39836020cf757684c158e74/library_capsule_2x.jpg",
+    "created_at": "2026-12-25T11:24:03.364298+00:00",
+    "id": 444,
+    "description": "笨蛋僵尸下地狱100层只为获得真爱",
+    "genre": "动作/角色扮演/Roguelike/闯关/电波系/刷宝",
+    "playtime": "20h+",
+    "developer": "GPTRACK50",
+    "release_year": 2026,
+    "platform": "PC/PS5",
+    "name_en": "Stupid Never Dies"
   }
 ]
