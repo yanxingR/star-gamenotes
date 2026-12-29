@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-29",
  "dims": [
   {
    "key": "craft",
@@ -113,8 +113,8 @@ window.GN_DATA = {
   ],
   "tagCounts": {
    "夯": 13,
-   "顶级": 20,
-   "人上人": 20,
+   "顶级": 21,
+   "人上人": 19,
    "NPC": 17,
    "拉": 7,
    "拉完了": 2
@@ -3882,7 +3882,7 @@ window.GN_DATA = {
    "name": "纵横秘湾",
    "name_en": "Corsair Cove",
    "score": 8.24,
-   "tag": "人上人",
+   "tag": "顶级",
    "dims": [
     9.6,
     8.47,
