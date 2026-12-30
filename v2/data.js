@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-29",
+ "generatedAt": "2026-12-30",
  "dims": [
   {
    "key": "craft",
@@ -98,8 +98,8 @@ window.GN_DATA = {
   }
  ],
  "stats": {
-  "count": 79,
-  "avg": 8.1913,
+  "count": 80,
+  "avg": 8.1876,
   "median": 8.15,
   "max": 9.31,
   "min": 6.59,
@@ -115,7 +115,7 @@ window.GN_DATA = {
    "夯": 13,
    "顶级": 21,
    "人上人": 19,
-   "NPC": 17,
+   "NPC": 18,
    "拉": 7,
    "拉完了": 2
   },
@@ -124,14 +124,14 @@ window.GN_DATA = {
   "gamesThisYear": 35
  },
  "dimAvg": {
-  "craft": 8.4329,
-  "content": 7.528,
-  "gameplay": 8.3987,
-  "story": 7.2519,
-  "immersion": 9.0127,
-  "art": 8.2532,
-  "audio": 8.6316,
-  "love": 8.981
+  "craft": 8.4275,
+  "content": 7.5221,
+  "gameplay": 8.3938,
+  "story": 7.2456,
+  "immersion": 9.0,
+  "art": 8.2625,
+  "audio": 8.6387,
+  "love": 8.9688
  },
  "games": [
   {
@@ -199,7 +199,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 68
+   "rank": 69
   },
   {
    "id": 367,
@@ -332,7 +332,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 59
+   "rank": 60
   },
   {
    "id": 369,
@@ -465,7 +465,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 70
+   "rank": 71
   },
   {
    "id": 371,
@@ -531,7 +531,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 65
+   "rank": 66
   },
   {
    "id": 372,
@@ -665,7 +665,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 71
+   "rank": 72
   },
   {
    "id": 374,
@@ -797,7 +797,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 73
+   "rank": 74
   },
   {
    "id": 376,
@@ -1131,7 +1131,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 67
+   "rank": 68
   },
   {
    "id": 381,
@@ -1660,7 +1660,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 72
+   "rank": 73
   },
   {
    "id": 389,
@@ -1726,7 +1726,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 75
+   "rank": 76
   },
   {
    "id": 390,
@@ -1791,7 +1791,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 61
+   "rank": 62
   },
   {
    "id": 391,
@@ -1860,7 +1860,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 69
+   "rank": 70
   },
   {
    "id": 392,
@@ -2329,7 +2329,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 62
+   "rank": 63
   },
   {
    "id": 399,
@@ -2463,7 +2463,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 57
+   "rank": 58
   },
   {
    "id": 401,
@@ -2530,7 +2530,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 60
+   "rank": 61
   },
   {
    "id": 402,
@@ -2663,7 +2663,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 66
+   "rank": 67
   },
   {
    "id": 404,
@@ -2728,7 +2728,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 77
+   "rank": 78
   },
   {
    "id": 405,
@@ -3405,7 +3405,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 79
+   "rank": 80
   },
   {
    "id": 415,
@@ -3475,7 +3475,7 @@ window.GN_DATA = {
     "Xbox",
     "NS"
    ],
-   "rank": 58
+   "rank": 59
   },
   {
    "id": 416,
@@ -3875,7 +3875,7 @@ window.GN_DATA = {
     "PC",
     "NS"
    ],
-   "rank": 76
+   "rank": 77
   },
   {
    "id": 422,
@@ -4003,7 +4003,7 @@ window.GN_DATA = {
     "PS5",
     "NS"
    ],
-   "rank": 78
+   "rank": 79
   },
   {
    "id": 424,
@@ -4202,7 +4202,7 @@ window.GN_DATA = {
     "PS5",
     "Xbox"
    ],
-   "rank": 74
+   "rank": 75
   },
   {
    "id": 427,
@@ -5195,7 +5195,7 @@ window.GN_DATA = {
    "platform": [
     "PC"
    ],
-   "rank": 63
+   "rank": 64
   },
   {
    "id": 442,
@@ -5405,7 +5405,64 @@ window.GN_DATA = {
     "PC",
     "PS5"
    ],
-   "rank": 64
+   "rank": 65
+  },
+  {
+   "id": 445,
+   "name": "磕磕绊绊圆舞曲",
+   "name_en": "",
+   "score": 7.9,
+   "tag": "NPC",
+   "dims": [
+    8.0,
+    7.06,
+    8.0,
+    6.75,
+    8.0,
+    9.0,
+    9.2,
+    8.0
+   ],
+   "subs": [
+    [
+     8.0,
+     8.0
+    ],
+    [
+     7.5,
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/bc261d3273b567467ba372698f923ba9698fc6a4/library_header_schinese_2x.jpg",
+   "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/ecd04e4cf600a6775eae1eb16bfe4fd52dbd8a9c/library_capsule_schinese_2x.jpg",
+   "desc": "",
+   "genre": [],
+   "playtime": "",
+   "developer": "Flyway Games",
+   "year": null,
+   "platform": [],
+   "rank": 57
   }
  ]
 };
