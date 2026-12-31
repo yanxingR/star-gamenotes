@@ -532,7 +532,13 @@
   }
 
   function voteDeadline(year) {
+    if (Number(year) === 2026) return new Date("2027-02-06T00:00:00+08:00");
     return new Date(`${year}-12-31T23:59:59+08:00`);
+  }
+
+  function voteDeadlineLabel(year) {
+    if (Number(year) === 2026) return "2027-02-06 00:00（大年初一，北京时间）";
+    return `${year}-12-31 23:59（北京时间）`;
   }
 
   function voteIsOpen(year) {
@@ -563,8 +569,8 @@
     const label = isCurrent ? (currentVoteOpen ? "投票进行中" : "投票已结束") : "站内评选";
     const labelTitle = isCurrent
       ? currentVoteOpen
-        ? `投票范围：站内已收录的 ${edition.year} 游戏；截止 ${edition.year}-12-31 23:59`
-        : `投票已于 ${edition.year}-12-31 23:59 结束`
+        ? `投票范围：站内已收录的 ${edition.year} 游戏；截止 ${voteDeadlineLabel(edition.year)}`
+        : `投票已于 ${voteDeadlineLabel(edition.year)} 结束`
       : "评选范围：站内已评分作品";
 
     const slides = AWARDS.categories

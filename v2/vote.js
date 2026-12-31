@@ -129,8 +129,16 @@
   const year = Number(AWARDS.currentVoteYear);
   const categories = AWARDS.categories;
   const INDIE_IDS = new Set((AWARDS.indieIds || []).map(Number));
-  const DEADLINE = new Date(`${year}-12-31T23:59:59+08:00`);
-  const DEADLINE_LABEL = `${year}-12-31 23:59`;
+  function deadlineFor(y) {
+    if (Number(y) === 2026) return new Date("2027-02-06T00:00:00+08:00");
+    return new Date(`${y}-12-31T23:59:59+08:00`);
+  }
+  function deadlineLabel(y) {
+    if (Number(y) === 2026) return "2027-02-06 00:00（大年初一，北京时间）";
+    return `${y}-12-31 23:59（北京时间）`;
+  }
+  const DEADLINE = deadlineFor(year);
+  const DEADLINE_LABEL = deadlineLabel(year);
 
   function categoryAllows(catKey, g) {
     if (catKey === "indie") {
@@ -157,7 +165,7 @@
     if (!deadlineEl) return;
     const open = isVotingOpen();
     deadlineEl.textContent = open
-      ? `投票截止：${DEADLINE_LABEL}（北京时间）`
+      ? `投票截止：${DEADLINE_LABEL}`
       : `投票已于 ${DEADLINE_LABEL} 结束`;
     deadlineEl.classList.toggle("is-closed", !open);
   }
