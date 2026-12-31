@@ -1,7 +1,7 @@
 /* Generated from data.json (original index page) — do not edit by hand. */
 window.GN_DATA = {
  "source": "原 index 页 · data.json",
- "generatedAt": "2026-12-30",
+ "generatedAt": "2026-12-31",
  "dims": [
   {
    "key": "craft",
@@ -114,14 +114,14 @@ window.GN_DATA = {
   "tagCounts": {
    "夯": 13,
    "顶级": 21,
-   "人上人": 19,
-   "NPC": 18,
+   "人上人": 18,
+   "NPC": 19,
    "拉": 7,
    "拉完了": 2
   },
   "yearMin": 2017,
   "yearMax": 2026,
-  "gamesThisYear": 35
+  "gamesThisYear": 36
  },
  "dimAvg": {
   "craft": 8.4275,
@@ -2999,10 +2999,10 @@ window.GN_DATA = {
   },
   {
    "id": 409,
-   "name": "Monster Hunter Stories 3: 命运双龙",
+   "name": "怪物猎人物语3: 命运双龙",
    "name_en": "Monster Hunter Stories 3: Twisted Reflection",
    "score": 8.08,
-   "tag": "人上人",
+   "tag": "NPC",
    "dims": [
     8.0,
     7.53,
@@ -5410,7 +5410,7 @@ window.GN_DATA = {
   {
    "id": 445,
    "name": "磕磕绊绊圆舞曲",
-   "name_en": "",
+   "name_en": "Waltz and Jam",
    "score": 7.9,
    "tag": "NPC",
    "dims": [
@@ -5456,12 +5456,23 @@ window.GN_DATA = {
    ],
    "cover": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/bc261d3273b567467ba372698f923ba9698fc6a4/library_header_schinese_2x.jpg",
    "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/ecd04e4cf600a6775eae1eb16bfe4fd52dbd8a9c/library_capsule_schinese_2x.jpg",
-   "desc": "",
-   "genre": [],
-   "playtime": "",
+   "desc": "失忆的纯真灵魂“华尔兹”，与能变形的幽灵小狗“贾姆”结伴，在以“七宗罪”为灵感的手绘死后世界里解开谜题、击败首领，收集七枚印章以寻找通往“上城区”的道路",
+   "genre": [
+    "动作",
+    "角色扮演",
+    "平台跳跃",
+    "解谜",
+    "闯关",
+    "手绘风"
+   ],
+   "playtime": "15h+",
    "developer": "Flyway Games",
-   "year": null,
-   "platform": [],
+   "year": 2026,
+   "platform": [
+    "PC",
+    "PS5",
+    "NS"
+   ],
    "rank": 57
   }
  ]

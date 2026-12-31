@@ -2451,9 +2451,9 @@
     "name_en": "Pragmata"
   },
   {
-    "name": "Monster Hunter Stories 3: 命运双龙",
+    "name": "怪物猎人物语3: 命运双龙",
     "score": 8.08,
-    "tag": "人上人",
+    "tag": "NPC",
     "dims": [
       8.0,
       7.53,
@@ -4551,12 +4551,12 @@
     "cover_thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/ecd04e4cf600a6775eae1eb16bfe4fd52dbd8a9c/library_capsule_schinese_2x.jpg",
     "created_at": "2026-12-30T11:59:22.268413+00:00",
     "id": 445,
-    "description": "",
-    "genre": "",
-    "playtime": "",
+    "description": "失忆的纯真灵魂“华尔兹”，与能变形的幽灵小狗“贾姆”结伴，在以“七宗罪”为灵感的手绘死后世界里解开谜题、击败首领，收集七枚印章以寻找通往“上城区”的道路",
+    "genre": "动作/角色扮演/平台跳跃/解谜/闯关/手绘风",
+    "playtime": "15h+",
     "developer": "Flyway Games",
-    "release_year": null,
-    "platform": "",
-    "name_en": null
+    "release_year": 2026,
+    "platform": "PC/PS5/NS",
+    "name_en": "Waltz and Jam"
   }
 ]
